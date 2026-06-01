@@ -1,0 +1,43 @@
+const express = require('express');
+const router = express.Router();
+const TherapyController = require('../../controllers/therapy.controller');
+const {checkPermission} = require('../..//middlewares/checkPermission');
+const auditlogs = require('../../middlewares/auditlogs');
+
+
+
+router.get('/list', checkPermission('therapies', 'readonly'), TherapyController.therapylist);
+router.get('/entityAttributeList', checkPermission('therapies', 'readonly'), TherapyController.entityAttributeList);
+router.get('/treatmentstatuses', checkPermission('th_status', 'readonly'), TherapyController.getalltreatmentstatuses);
+router.get('/treatmentJourneyStep', checkPermission('therapies', 'readonly'), TherapyController.getTreatmentJourneyStep);
+router.get('/getTreatmentStatus/:id', checkPermission('th_status', 'readonly'), TherapyController.updatedTreatmentJourneyStep);
+router.get('/productlist', checkPermission('therapies', 'readonly'), TherapyController.productlist);
+router.get('/labslist', checkPermission('therapies', 'readonly'), TherapyController.labslist);
+router.get('/HCPlist', checkPermission('therapies', 'readonly'), TherapyController.hcpList);
+router.get('/:id', checkPermission('therapies', 'readonly'), TherapyController.getTherapy);
+// router.post('/add', checkPermission('therapies', 'full'), auditlogs('Therapy', 'add'), TherapyController.add);
+// router.put('/edit/:id', checkPermission('therapies', 'full'), auditlogs('Therapy', 'edit'), TherapyController.edit);
+// router.delete('/:id', checkPermission('therapies', 'full'), auditlogs('Therapy', 'delete'), TherapyController.deleteTherapy);
+router.post('/add', checkPermission('therapies', 'full'), TherapyController.add);
+router.put('/edit/:id', checkPermission('therapies', 'full'), TherapyController.edit);
+router.delete('/:id', checkPermission('therapies', 'full'), TherapyController.deleteTherapy);
+router.get('/get/integrationList', checkPermission('th_integrations', 'readonly'), TherapyController.getIntegration);
+router.get('/verifyid/:id', checkPermission('therapies', 'readonly'), TherapyController.verifyid);
+router.get('/manufacturer/:id', checkPermission('th_manufacturer', 'readonly'), TherapyController.getmanufacturerList);
+router.get('/labs/:id', checkPermission('th_manufacturer', 'readonly'), TherapyController.getLabsList);
+router.get('/HCP/:id', checkPermission('th_manufacturer', 'readonly'), TherapyController.getHCPList);
+router.post('/addManufactureOrg/:id', checkPermission('th_manufacturer', 'full'), TherapyController.addManufacturerOrg);
+// router.post('/addLabOrg/:id', checkPermission('th_manufacturer', 'full'), auditlogs('Manufacturer', 'add'), TherapyController.addLabOrg);
+// router.post('/addHCPOrg/:id', checkPermission('th_manufacturer', 'full'), auditlogs('Manufacturer', 'add'), TherapyController.addHCPOrg);
+router.post('/addLabOrg/:id', checkPermission('th_manufacturer', 'full'), TherapyController.addLabOrg);
+router.post('/addHCPOrg/:id', checkPermission('th_manufacturer', 'full'), TherapyController.addHCPOrg);
+router.get('/sample/list', checkPermission('th_sample_type', 'readonly'), TherapyController.getSamplesList);
+router.get('/sample/:id', checkPermission('th_sample_type', 'readonly'), TherapyController.getSampleByTherapyId);
+router.post('/addIntegration', checkPermission('th_integrations', 'readonly'), TherapyController.addIntegration);
+router.post('/attributeExtension', checkPermission('therapies', 'full'), TherapyController.addAttributeExtension);
+router.get('/attributeExtension/:therapyId/:entityType', checkPermission('th_status', 'readonly'), TherapyController.getAttributeExtension);
+router.get('/attributeExtension/:therapyId/:entityType/:entityId', checkPermission('th_status', 'readonly'), TherapyController.getAttributeExtensionByEntityId);
+router.put('/integrationCourier/edit/:id', checkPermission('th_integrations', 'readonly'), TherapyController.updateIntegration);
+router.put('/updateAttributeOrdinal/:attributeDefId/:move', checkPermission('th_integrations', 'readonly'), TherapyController.updateAttributeOrdinal);
+router.delete('/integration/delete/:id',checkPermission('th_integrations', 'readonly'),TherapyController.deleteIntegration);
+module.exports = router;

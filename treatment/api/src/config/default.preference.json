@@ -1,0 +1,33 @@
+{
+    "landingPage": "/dashboard",
+    "language": "English",
+    "therapy": "Therapy A",
+    "grid": [
+        {
+            "name": "User",
+            "columnVisibility": [
+                "userId",
+                "firstName",
+                "lastName",
+                "isActive"
+            ],
+            "sort": {
+                "column": "userId",
+                "order": "desc"
+            }
+        },
+        {
+            "name": "Therapy",
+            "columnVisibility": [
+                "therapyId",
+                "name",
+                "description",
+                "status"
+            ],
+            "sort": {
+                "column": "name",
+                "order": "asc"
+            }
+        }
+    ]
+}

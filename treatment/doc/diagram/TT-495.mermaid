@@ -1,0 +1,13 @@
+
+flowchart TD 
+    A(Start) -->|Enter Data| B[Save]
+    B --> C{Data Complete?}
+    C -->|No| B
+    C -->|Yes| B1[Book]
+    B1 --> E{Courier Integrated?}
+    E -->|No| F[Manual Entry]
+    E -->|YES| G[Submit Booking to External Courier]
+    F -->|Done| H(Complete booking step)
+    G -->|Outcome| I{Success?}
+    I -->|Success| H
+    I -->|Fail| B

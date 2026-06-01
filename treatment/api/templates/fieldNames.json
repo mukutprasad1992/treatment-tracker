@@ -1,0 +1,102 @@
+[
+    {
+        "value": "treatmentId",
+        "name": "Treatment ID"
+    },
+    {
+        "value": "TherapyName",
+        "name": "Therapy Name"
+    },
+    {
+        "value": "sitename",
+        "name": "Site Name"
+    },
+    {
+        "value": "subjectId",
+        "name": "Subject ID"
+    },
+    {
+        "value": "patientId",
+        "name": "Patient ID"
+    },
+    {
+        "value": "therapyId",
+        "name": "TherapyId"
+    },
+    {
+        "value": "organizationId",
+        "name": "Organization ID"
+    },
+    {
+        "value": "name",
+        "name": "Name"
+    },
+    {
+        "value": "productName",
+        "name": "Product Name"
+    },
+    {
+        "value": "modalityType",
+        "name": "Modality Type"
+    },
+    {
+        "value": "modalitySubType",
+        "name": "Modality Sub Type"
+    },
+    {
+        "value": "type",
+        "name": "Phase"
+    },
+    {
+        "value": "status",
+        "name": "Status"
+    },
+    {
+        "value": "drugAvailabilityDelayDefault",
+        "name": "Drug Availability Time"
+    },
+    {
+        "value": "sampleType",
+        "name": "Sample Type"
+    },
+    {
+        "value": "treatmentStatuses",
+        "name": "Treatment Statuses"
+    },
+    {
+        "value": "startDate",
+        "name": "Start Date"
+    },
+    {
+        "value": "endDate",
+        "name": "End Date"
+    },
+    {
+        "value": "treatmentJourneyStep",
+        "name": "Treatment Journey Step"
+    },
+    {
+        "value": "Organizations",
+        "name": "Organizations"
+    },
+    {
+        "value": "couriers",
+        "name": "Couriers"
+    },
+    {
+        "value": "locations",
+        "name": "Sites/Locations"
+    },
+    {
+        "value": "fieldLabels",
+        "name": "Field Labels"
+    },
+    {
+        "value": "additionalFields",
+        "name": "Additional Fields"
+    },
+    {
+        "value": "integrations",
+        "name": "Integrations"
+    }
+]

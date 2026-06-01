@@ -1,0 +1,328 @@
+.css-12i7wg6-MuiPaper-root-MuiDrawer-paper {
+  height: 100vh;
+  z-index: 9999;
+}
+
+.css-i4bv87-MuiSvgIcon-root [data-field="delete"] {
+  color: red;
+}
+
+.css-z2dqt4-MuiPaper-root-MuiAppBar-root {
+  box-shadow: none;
+  border-bottom: 1px solid #ddd;
+}
+
+.css-1slnj5u-MuiPaper-root {
+  box-shadow: none;
+}
+
+.css-j5fvzp-MuiPaper-root-MuiAppBar-root {
+  box-shadow: none;
+  border-bottom: 1px solid #ddd;
+}
+
+.css-dhvns5-MuiButtonBase-root-MuiIconButton-root {
+  transition: 1.5s ease-in-out;
+}
+
+.css-zow5z4-MuiGrid-root>.MuiGrid-item {
+  padding-left: 0px;
+}
+.mui-dwxs74-MuiButtonBase-root-MuiButton-root {
+  color: #141414
+}
+
+
+h1 {
+  color: transparent !important;
+}
+
+h2 {
+  color: #4a4949 !important;
+  font-size: 30px !important;
+}
+
+/* a{
+  color: black;
+  text-decoration: underline;
+  text-decoration-color: #12A0CC;
+} */
+
+.css-mhc70k-MuiGrid-root>.MuiGrid-item {
+  padding-inline: 10px;
+}
+
+.css-sm84pl-MuiDataGrid-root .super-app-theme--header {
+  background-color: #ddd;
+}
+
+.css-sm84pl-MuiDataGrid-root .MuiDataGrid-columnHeader,
+.css-sm84pl-MuiDataGrid-root .MuiDataGrid-cell {
+  padding: 0 0px 0 10px;
+}
+
+.css-zow5z4-MuiGrid-root {
+  width: 100%;
+}
+
+.css-sghohy-MuiButtonBase-root-MuiButton-root {
+  background-image: linear-gradient(to right, #03426F, #0391BA);
+}
+
+.css-1dd0suk-MuiToolbar-root img {
+  margin-right: 10px;
+}
+
+.css-78trlr-MuiButtonBase-root-MuiIconButton-root {
+  cursor: default;
+}
+
+.css-1z0g18q-MuiDataGrid-root .MuiDataGrid-row {
+  max-height: 44px !important;
+  min-height: 44px !important;
+}
+.ReactFlagsSelect-module_label__27pw9{
+  font-size: 16px!important;
+   color: black !important;
+}
+
+.mui-trkwff-MuiPaper-root-MuiAlert-root{
+  border-radius: 0px!important;
+}
+.ReactFlagsSelect-module_selectBtn__19wW7{
+  border: none !important;
+}
+
+.mui-fxnx12-MuiButtonBase-root-MuiTab-root.Mui-selected {
+  color: #12A0CC;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.mui-1aquho2-MuiTabs-indicator {
+  background-color: #12A0CC;
+}
+/* .mui-1hsz34s-MuiDrawer-docked .MuiDrawer-paper {
+  background: #003F6F !important;
+  border-top-right-radius: 20px !important;
+  border-bottom-right-radius: 20px  !important;
+} */
+
+.mui-zxdg2z {
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-left: 3px;
+  margin-right: 3px;
+}
+.MuiDataGrid-root {
+  border-radius: 15px;
+  background-color: #FFFFFF;
+  border: none;
+}
+
+/* .primaryButton {
+  background-color: #12A0CC;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+} */
+.cancelBtn{
+  background-color: #ffff;
+  color: #50B2D1;
+  font-size: 14px;
+  border: 1px solid #50B2D1;
+  font-weight: bold;
+}
+
+.icon-button {
+  /* border: 1px solid #9cd1e1;
+  border-radius: 50%;
+  padding: 5px 6px 6px 7px */
+  font-size:22px;
+}
+
+.action-icon {
+  color: #15A3CF;
+  font-size: 22px;
+}
+
+.mui-zxr804-MuiPaper-root-MuiAppBar-root {
+  background-color: #fff;
+  color: rgba(0, 0, 0, 0.87);
+  -webkit-transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  box-shadow: 0px 2px 4px -1px rgba(0, 0, 0, 0.2), 0px 4px 5px 0px rgba(0, 0, 0, 0.14), 0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  position: fixed;
+  z-index: 1100;
+  top: 0;
+  left: 4rem !important;
+  right: 0;
+  background-color: #12A0CC;
+  color: #fff;
+  background-color: #fff;
+  color: #000;
+  box-shadow: none;
+  border-bottom: 1px solid #ccc;
+  width: calc(100vw - 5.3rem);
+  z-index: 1201;
+  -webkit-transition: width 195ms cubic-bezier(0.4, 0, 0.6, 1) 0ms, margin 195ms cubic-bezier(0.4, 0, 0.6, 1) 0ms;
+  transition: width 195ms cubic-bezier(0.4, 0, 0.6, 1) 0ms, margin 195ms cubic-bezier(0.4, 0, 0.6, 1) 0ms;
+  width: calc(100vw - 4.3rem);
+ }
+ 
+ .mui-178nd8p-MuiPaper-root-MuiAppBar-root {
+  background-color: #fff;
+  color: rgba(0, 0, 0, 0.87);
+  -webkit-transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  box-shadow: 0px 2px 4px -1px rgba(0, 0, 0, 0.2), 0px 4px 5px 0px rgba(0, 0, 0, 0.14), 0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  position: fixed;
+  z-index: 1100;
+  top: 0;
+  left: 15rem !important;
+  right: 0;
+  background-color: #12A0CC;
+  color: #fff;
+  background-color: #fff;
+  color: #000;
+  box-shadow: none;
+  border-bottom: 1px solid #ccc;
+  width: calc(100vw - 16.2rem);
+  z-index: 1201;
+  -webkit-transition: width 225ms cubic-bezier(0.4, 0, 0.6, 1) 0ms, margin 225ms cubic-bezier(0.4, 0, 0.6, 1) 0ms;
+  transition: width 225ms cubic-bezier(0.4, 0, 0.6, 1) 0ms, margin 225ms cubic-bezier(0.4, 0, 0.6, 1) 0ms;
+  margin-left: 0px;
+  width: calc(100% - 240px);
+  width: calc(100vw - 15rem);
+ }
+
+ button:hover {
+  background-color: #80bfef;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.cancelButton {
+  color: #0090BD;
+  border: 1px solid !important;
+  border-radius: 6px;
+}
+
+.backButton {
+  color: #16406E;
+  background-color: #CCDFEE;
+  border-radius: 6px;
+}
+
+.saveButton, .assignButton, .submitButton, .updateButton, .deleteButton {
+  color: #FFFFFF;
+  background-color: #0090BD;
+  border-radius: 6px;
+}
+
+.continueButton {
+  color: #FFFFFF;
+  background-color: #16406E;
+  border-radius: 6px;
+}
+
+.withdrawButton {
+  color: #000000;
+  background-color: #FCB415;
+  border-radius: 6px;
+}
+
+.commentButton {
+  background-color: #6D6E71;
+  color: #FFFFFF;
+  border-radius: 6px;
+}
+
+.approveButton {
+  color: #000000;
+  border-color: #3EB65E;
+  border: 2px;
+  border-radius: 6px;
+}
+
+.rejectButton {
+  color: #D64040;
+  border: 2px;
+  border-radius: 6px;
+}
+
+
+.cancelButton:hover {
+  color: #0090BD;
+  border: 1px;
+  opacity: 0.5;
+}
+
+.backButton:hover {
+  color: #16406E;
+  background-color: #CCDFEE;
+  opacity: 0.5;
+}
+
+.saveButton:hover, .assignButton:hover, .submitButton:hover, .updateButton:hover, .deleteButton:hover {
+  color: #FFFFFF;
+  background-color: #0090BD;
+  opacity: 0.5;
+}
+
+.continueButton:hover {
+  color: #FFFFFF;
+  background-color: #16406E;
+  opacity: 0.5;
+}
+
+.withdrawButton:hover {
+  color: #000000;
+  background-color: #FCB415;
+  opacity: 0.5;
+}
+
+.commentButton:hover {
+  background-color: #6D6E71;
+  color: #FFFFFF;
+  opacity: 0.5;
+}
+
+.approveButton:hover {
+  color: #000000;
+  border: 2px;
+  opacity: 0.5;
+}
+
+.rejectButton:hover {
+  color: #D64040;
+  border: 2px;
+  opacity: 0.5;
+}
+
+ /* Test */
+

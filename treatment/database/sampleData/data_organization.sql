@@ -1,0 +1,9 @@
+INSERT INTO organization (organizationId,parentOrganizationId,description,`type`,securityLevel,website,contactEmail,contactName,phone,city,state,country,name,alias,lastUpdateAt,lastUpdateBy) VALUES
+	 ('org0',NULL,'A sponsor organization','Sponsor','Therapy','https://www.sponsor1.com','admin@sponsor1.com','John Doe','+1 415 555 1234','Redwood City','CA','US','Sponsor 0','Top Level Sponsor','2024-09-16 06:09:03','System'),
+	 ('org1',NULL,'A sponsor organization','Sponsor','Therapy','https://www.sponsor1.com','admin@sponsor1.com','John Doe','+1-555-555-5555','Redwood City','CA','US','Sponsor 1','Top Level Sponsor','2024-09-16 05:40:15','System'),
+	 ('org_cdmo1',NULL,'A CDMO organization','CDMO','Product','https://www.cdmo1.com','admin@cdmo1.com','John Doe',NULL,'Redwood City','CA','US','CDMO 1','CDMO1','2024-06-01 00:20:00','System'),
+	 ('org_cdmo2',NULL,'A CDMO organization','CDMO','Product','https://www.cdmo2.com','admin@cdmo2.com','John Doe',NULL,'Redwood City','CA','US','CDMO2','CDMO2','2024-06-01 00:20:00','System'),
+	 ('org_hcp1',NULL,'A HCP organization','HCP','Treatment','https://www.hcp1.com','admin@hcp1.com','John Doe','','Redwood City','CA','US','HCP 1','HCP2','2024-09-05 16:57:46','System'),
+	 ('org_hcp2',NULL,'A HCP organization','HCP','Treatment','https://www.hcp2.com','admin@hcp2.com','John Doe',NULL,'Redwood City','CA','US','HCP 2','HCP2','2024-06-01 00:20:00','System'),
+	 ('sg_therapy_1A_1B',NULL,'Access Group for Th1A and Th1B','Security Group','Therapy',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'sg_A_1B','sg_A_1B','2024-06-01 00:20:00','System'),
+	 ('system',NULL,'built-in system organization','built-in','Therapy','https://www.blue-squared.com','admin@blue-squared.com','John Doe',NULL,'Redwood City','CA','US','Software Owner','System Organization','2024-06-01 00:20:00','System');

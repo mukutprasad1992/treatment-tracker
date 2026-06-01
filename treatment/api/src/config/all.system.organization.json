@@ -1,0 +1,42 @@
+[
+    {
+        "organizationType":"Sponsor",
+        "securityLevel":"Therapy",
+        "isEditable":true
+    },
+    {
+        "organizationType":"CRO",
+        "securityLevel":"Therapy",
+        "isEditable":true
+    },
+    {
+        "organizationType":"HCP",
+        "securityLevel":"Treatment",
+        "isEditable":true
+    },
+    {
+        "organizationType":"Lab",
+        "securityLevel":"Treatment",
+        "isEditable":true
+    },
+    {
+        "organizationType":"CDMO",
+        "securityLevel":"Product",
+        "isEditable":true
+    },
+    {
+        "organizationType":"OTHERS",
+        "securityLevel":"Treatment",
+        "isEditable":true
+    },
+    {
+        "organizationType":"built-in",
+        "securityLevel":"system",
+        "isEditable":false
+    },
+    {
+        "organizationType":"Security Group",
+        "securityLevel":"system",
+        "isEditable":false
+    }
+]

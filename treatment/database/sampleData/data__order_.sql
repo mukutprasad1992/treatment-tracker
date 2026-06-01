@@ -1,0 +1,3 @@
+INSERT INTO `order` (orderId,treatmentId,`type`,orderDate,orderStatus,coiNumber,targetCompletionDate,estimateProductArrivalDate,estimateInfusionDate,actualProductArrivalDate,actualInfusionDate,sampleCollectionSiteId,drugDeliverySiteId,workId,lastUpdateAt,lastUpdateBy) VALUES
+	 ('auto-123-a','auto-123','Product','2024-09-15','approved','CHA999924KN2A5N','2024-10-25','2024-09-16','2024-09-18','2024-10-23',NULL,'1001','1101','d286330373f411efbe9406b17','2024-09-16 06:27:50','System'),
+	 ('test','auto-test-1','Product','2024-09-16','approved','CHA999924PXV0MH',NULL,'2024-09-16','2024-09-18','2024-10-31',NULL,'1101','1001','18d718e7746e11efbe9406b17','2024-09-16 20:56:02','System');

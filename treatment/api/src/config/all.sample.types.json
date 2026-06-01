@@ -1,0 +1,17 @@
+[
+    {
+      "sampleType": "Blood",
+      "sampleTypeId": "DIN",
+      "description": "Blood"
+    },
+    {
+      "sampleType": "Tissue",
+      "sampleTypeId": "Block ID",
+      "description": "tissue"
+    },
+    {
+      "sampleType": "type 3",
+      "sampleTypeId": "DIN1",
+      "description": "additional type"
+    }
+  ]

@@ -1,0 +1,86 @@
+[
+    {
+        "seq": 1,
+        "step": "PatientOnboardRequest",
+        "isRequired": true,
+        "stage": "Patient Onboard",
+        "requiredSteps": []
+    },
+    {
+        "seq": 2,
+        "step": "PatientOnboardApproval",
+        "isRequired": false,
+        "stage": "Patient Onboard",
+        "requiredSteps": []
+    },
+    {
+        "seq": 3,
+        "step": "DrugProductOrder",
+        "isRequired": false,
+        "stage": "Drug Product Order",
+        "requiredSteps": ["PatientOnboardApproval"]
+    },
+    {
+        "seq": 4,
+        "step": "DrugProductOrderReview",
+        "isRequired": false,
+        "stage": "Drug Product Order",
+        "requiredSteps": []
+    },
+    {
+        "seq": 5,
+        "step": "DrugProductOrderApproval",
+        "isRequired": false,
+        "stage": "Drug Product Order",
+        "requiredSteps": []
+    },
+    {
+        "seq": 6,
+        "step": "SampleShipmentBooking",
+        "isRequired": false,
+        "stage": "Sample Collection",
+        "requiredSteps": ["DrugProductOrderApproval"]
+    },
+    {
+        "seq": 7,
+        "step": "SampleCollection",
+        "isRequired": false,
+        "stage": "Sample Collection",
+        "requiredSteps": []
+    },
+    {
+        "seq": 8,
+        "step": "SampleShipment",
+        "isRequired": false,
+        "stage": "Sample Collection",
+        "requiredSteps": []
+    },
+    {
+        "seq": 9,
+        "step": "DrugProductManufacturing",
+        "isRequired": false,
+        "stage": "Drug Production",
+        "requiredSteps": []
+    },
+    {
+        "seq": 10,
+        "step": "DrugProductShipmentBooking",
+        "isRequired": false,
+        "stage": "Drug Production",
+        "requiredSteps": ["DrugProductManufacturing"]
+    },
+    {
+        "seq": 11,
+        "step": "DrugProductShipment",
+        "isRequired": false,
+        "stage": "Drug Production",
+        "requiredSteps": ["DrugProductShipmentBooking"]
+    },
+    {
+        "seq": 12,
+        "step": "Infusion",
+        "isRequired": true,
+        "stage": "Infusion",
+        "requiredSteps": ["DrugProductShipment"]
+    }
+]

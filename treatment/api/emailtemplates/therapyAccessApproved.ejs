@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Therapy Access Approved</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background-color: #4CAF50;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+        }
+
+        .header img {
+            max-width: 100px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .header h1 {
+            margin: 0;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .footer {
+            background-color: #f1f1f1;
+            padding: 10px;
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            border-bottom-left-radius: 5px;
+            border-bottom-right-radius: 5px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 20px 0;
+            font-size: 16px;
+            color: white;
+            background-color: #4CAF50;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Your Request for Therapy Access is Approved!</h1>
+        </div>
+        <div class="content">
+            <p>Dear <%= userName %>,</p>
+            <p>Your request has been approved with the following details:</p>
+            <p><strong>Therapy ID:</strong> <%= therapyApprovedResults[0].therapyId %></p>
+            <p><strong>Therapy Name:</strong> <%= therapyApprovedResults[0].Therapy_Name %></p>
+            <p><strong>Therapy Phase:</strong> <%= therapyApprovedResults[0].phase %></p>
+            <p><strong>Therapy Status:</strong> <%= therapyApprovedResults[0].status %></p>
+            <p><strong>Therapy Start Date:</strong> <%= therapyApprovedResults[0].startDate %></p>
+            <p><strong>Therapy End Date:</strong> <%= therapyApprovedResults[0].endDate %></p>
+        </div>
+        <div class="footer">
+            <p>Best regards,</p>
+            <p>Treatment Tracker Team</p>
+        </div>
+    </div>
+</body>
+
+</html>

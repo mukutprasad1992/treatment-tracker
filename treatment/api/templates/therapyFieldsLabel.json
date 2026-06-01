@@ -1,0 +1,569 @@
+[
+  {
+    "key": "patientId",
+    "language": "en",
+    "screens": "Treatment, Treatment_List",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "siteId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "siteName",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "Patient Status",
+    "dataType": "string"
+  },
+  {
+    "key": "patientStatus",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "Patient Status",
+    "dataType": "string"
+  },
+  {
+    "key": "screenConsentDate",
+    "language": "en",
+    "screens": "Treatment",
+    "descsriptiom": "",
+    "dataType": "date"
+  },
+  {
+    "key": "drugArrivalDate",
+    "language": "en",
+    "screens": "Treatment",
+    "descsriptiom": "",
+    "dataType": "date"
+  },
+  {
+    "key": "comments",
+    "language": "en",
+    "screens": "Treatment",
+    "descsriptiom": "",
+    "dataType": "string"
+  },
+  {
+    "key": "courier",
+    "language": "en",
+    "screens": "Treatment",
+    "descsriptiom": "",
+    "dataType": "string"
+  },
+  {
+    "key": "updatedTimeStamp",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date-time"
+  },
+  {
+    "key": "waybill(infoOnly)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "deliveryDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "ixrsReleaseDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "infusionDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "orderId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "orderDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "orderStatus",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "sampleType",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "collectionLocation",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "scheduleCollectionDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "productName",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "phase",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "modalitySubType",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "drugDeliveryLocation",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "estimatedDrugArrivalDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "estimatedDrugDeliveryDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "manufacturer",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "productBatchId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "targetInfusionDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "treatmentId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "therapyName",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "enrollmentDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "subjectId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "firstname",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "HCPOrg",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "lastname",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "birthday",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "medicalId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "drugOrderInfo",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "drugOrderId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "coiNumber",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "drugName",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "batchId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "orderLastUpdatedAt",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "sampleInfo",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "collectionSite",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "scheduleSampleCollectionDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "orderInfo",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "samplePickUpLocation",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "address1",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "address2",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "city",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "state",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "zipCode",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "country",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "sampleDeliveryLocation",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "schedulePickUpDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "scheduleDeliveryDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "content(infoOnly)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "updatedAt(infoOnly)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "sampleType(infoOnly)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "shippingInstructions",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "waybillUrl(infoOnly)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "trackingUrl(infoOnly)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "actualCollectionDatetime",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "din",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "din(confirmation)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "dinLeukopakVolume",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "cellCountViability",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "cryoBagId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "cryoBagId(confirmation)",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "actualPickUpDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "actualDeliveryDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "manufactureStartDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "manufactureEndDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "productReadyDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "productExpiryDate",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "date"
+  },
+  {
+    "key": "productPickUpLocation",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "productDeliveryLocation",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "organizationId",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "status",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  },
+  {
+    "key": "writeYourComments",
+    "language": "en",
+    "screens": "Treatment",
+    "description": "",
+    "dataType": "string"
+  }
+]

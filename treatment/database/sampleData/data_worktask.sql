@@ -1,0 +1,4 @@
+INSERT INTO worktask (workId,userId,name,description,taskLink,taskStatus,dueDate,`action`,createAt,createBy,lastUpdateAt,lastUpdateBy) VALUES
+	 ('123','org1_admin','Therapy Access Request','Request access to therapy 1A and 1B for user org_hcp1_user1',NULL,'Open',NULL,NULL,'2024-06-18 00:00:00',NULL,'2024-06-18 00:00:00','System'),
+	 ('18d718e7746e11efbe9406b17','org_hcp1_admin','Order Approval Request','Order Approval Request','/treatment/edit/auto-test-1?orderid=test&workid=18d718e7746e11efbe9406b17&stepId=ApprovalDrug','Complete','2024-09-21 20:56:08','approve','2024-09-16 20:56:08','org_hcp1_admin','2024-09-16 20:56:08','System'),
+	 ('d286330373f411efbe9406b17','org_hcp1_admin','Order Approval Request','Order Approval Request','/treatment/edit/auto-123?orderid=auto-123-a&workid=d286330373f411efbe9406b17&stepId=ApprovalDrug','Complete','2024-09-21 06:28:01','approve','2024-09-16 06:28:01','org_hcp1_admin','2024-09-16 06:28:01','System');

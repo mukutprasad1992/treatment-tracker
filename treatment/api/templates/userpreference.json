@@ -1,0 +1,227 @@
+{
+    "landingPage": "/dashboard",
+    "language": "English",
+    "therapy": "",
+    "grid-user": {
+        "columnVisibility": {
+            "userid": true,
+            "firstName": true,
+            "lastName": true,
+            "email": true,
+            "phone": true,
+            "isActive": true,
+            "isApprover": true,
+            "Action": true,
+            "passwordNextChange": true,
+            "Therapy Access": true
+        },
+        "sort": {
+            "column": "userId",
+            "order": "asc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "userId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-role": {
+        "columnVisibility": {
+            "roleId": true,
+            "description": true,
+            "Action": true
+        },
+        "sort": {
+            "column": "roleId",
+            "order": "desc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "roleId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-organization": {
+        "columnVisibility": {
+            "organizationId": true,
+            "name": true,
+            "contactName": true,
+            "contactEmail": true,
+            "phone": true,
+            "securityLevel": true,
+            "alias": true,
+            "description": true,
+            "Action": true
+        },
+        "sort": {
+            "column": "organizationId",
+            "order": "asc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "organizationId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-therapy": {
+        "columnVisibility": {
+            "therapyId": true,
+            "name": true,
+            "type": true,
+            "status": true,
+            "startDate": true,
+            "endDate": true,
+            "Action": true,
+            "ownerOrgId": true
+        },
+        "sort": {
+            "column": "therapyId",
+            "order": "desc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "therapyId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-site": {
+        "columnVisibility": {
+            "siteId": true,
+            "siteName": true,
+            "type": true,
+            "street1": true,
+            "street2": true,
+            "city": true,
+            "state": true,
+            "country": true
+        },
+        "sort": {
+            "column": "siteId",
+            "order": "asc"
+        }
+    },
+    "grid-treatment": {
+        "columnVisibility": {
+            "treatmentId": true,
+            "subjectId": true,
+            "name": true,
+            "therapyOrganizationName":false,
+            "organizationId":true,
+            "therapyName": true,
+            "organizationName": false,
+            "siteName": true,
+            "patientId": true,
+            "type": true,
+            "Action": true
+        },
+        "sort": {
+            "column": "treatmentId",
+            "order": "asc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "treatmentId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-shipment": {
+        "columnVisibility": {
+            "therapyId": true,
+            "patientId": true,
+            "courierId": true,
+            "courierName":true,
+            "subjectNo": true,
+            "destinationSiteId": true,
+            "originSiteId": true,
+            "shipmentContent": true,
+            "status": true,
+            "schedulePickupDate": true,
+            "scheduleDeliveryDate": true,
+            "actualPickupDateTime": true,
+            "lastUpdateAt": true,
+            "waybill": true,
+            "actualDeliveryDateTime": true,
+            "Action": true,
+            "shipperStreet1": false,
+            "shipperStreet2": false,
+            "shipperCity": false,
+            "shipperState": false,
+            "shipperZip": false,
+            "shipperCountry": false,
+            "consigneeStreet1": false,
+            "consigneeStreet2": false,
+            "consigneeCity": false,
+            "consigneeState": false,
+            "consigneeZip": false,
+            "consigneeCountry": false
+        },
+        "sort": {
+            "column": "therapyId",
+            "order": "asc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "therapyId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-auditTrail": {
+        "columnVisibility": {
+            "changeId": true,
+            "changeAt": true,
+            "changeBy": true,
+            "summary": true,
+            "detail": true,
+            "event": true
+        },
+        "sort": {
+            "column": "changeId",
+            "order": "desc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "recordId",
+            "operator": "contains",
+            "value": ""
+        }
+    },
+    "grid-myTask": {
+        "columnVisibikity": {
+            "Action": true,
+            "ActionStatus": true,
+            "Description": true,
+            "DueDate": true,
+            "Name": true,
+            "Status": true,
+            "action": true,
+            "description": true,
+            "dueDate": true,
+            "name": true,
+            "taskStatus": true
+        },
+        "sort": {
+            "column": "dueDate",
+            "order": "asc"
+        },
+        "pageSize": "25",
+        "density": "standard",
+        "filter": {
+            "column": "name",
+            "operator": "contains",
+            "value": ""
+        }
+    }
+}

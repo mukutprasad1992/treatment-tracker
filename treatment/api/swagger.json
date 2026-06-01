@@ -1,0 +1,28 @@
+{
+    "swagger": "2.0",
+    "info": {
+      "version": "1.0.0",
+      "title": "User API",
+      "description": "API documentation for User management"
+    },
+    "host": "localhost:4000",
+    "basePath": "/api/v1",
+    "schemes": [
+      "http"
+    ],
+    "securityDefinitions": {
+      "Bearer": {
+        "type": "apiKey",
+        "name": "Authorization",
+        "in": "header",
+        "description": "Enter your Bearer token in the format `Bearer <token>`"
+      }
+    },
+    "security": [
+      {
+        "Bearer": ["eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJJZCI6Im9yZzFfYWRtaW4iLCJlbWFpbCI6ImFkbWluQHNwb25zb3IyLmNvbSIsIm9yZ2FuaXphdGlvbklkIjoib3JnMSIsInNlY3VyaXR5TGV2ZWwiOiJUaGVyYXB5Iiwic3VwZXJ1c2VyIjowfSwiaWF0IjoxNzIxODk2ODgxLCJleHAiOjE3MjE5ODMyODF9.Zic90A9ao3kN6VocgR4Ew79W1G_wPWCsJU7QRCYzz_8"]
+      }
+    ],
+    "paths": {}
+  }
+  
